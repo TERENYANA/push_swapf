@@ -3,14 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   parser.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: yyuskiv <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: yyuskiv <yyuskiv@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/30 14:06:16 by yyuskiv           #+#    #+#             */
-/*   Updated: 2026/01/30 14:31:00 by yyuskiv          ###   ########.fr       */
+/*   Updated: 2026/02/11 17:38:04 by yyuskiv          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+
 t_stack	*parse_args(int argc, char **argv)
 {
 	t_stack	*stack;
