@@ -24,3 +24,31 @@ void	sort_three(t_stack **a)
 	if ((*a)->value > (*a)->next->value)
 		sa(a);
 }
+
+void	sort_four(t_stack **a, t_stack **b)
+{
+	t_stack	*min;
+	int		size;
+
+	min = find_min(*a);
+	size = stack_size(*a);
+	while (*a != min)
+		do_rotation(a, 1, min->index > size / 2);
+	pb(a, b);
+	sort_three(a);
+	pa(a, b);
+}
+
+void	sort_five(t_stack **a, t_stack **b)
+{
+	t_stack	*min;
+	int		size;
+
+	size = stack_size(*a);
+	min = find_min(*a);
+	while (*a != min)
+		do_rotation(a, 1, min->index > size / 2);
+	pb(a, b);
+	sort_four(a, b);
+	pa(a, b);
+}

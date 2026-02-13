@@ -56,6 +56,8 @@ void				rrr(t_stack **a, t_stack **b);
 void				push_swap(t_stack **a, t_stack **b);
 void				turk_algorithm(t_stack **a, t_stack **b);
 void				sort_three(t_stack **a);
+void				sort_four(t_stack **a, t_stack **b);
+void				sort_five(t_stack **a, t_stack **b);
 t_stack				*find_target(t_stack *a, int value_from_b);
 void				find_all_targets(t_stack *a, t_stack *b);
 void				calculate_all_costs(t_stack *a, t_stack *b);
