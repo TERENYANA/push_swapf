@@ -30,6 +30,7 @@ void	sort_four(t_stack **a, t_stack **b)
 	t_stack	*min;
 	int		size;
 
+	assign_index(*a);
 	min = find_min(*a);
 	size = stack_size(*a);
 	while (*a != min)
@@ -44,6 +45,7 @@ void	sort_five(t_stack **a, t_stack **b)
 	t_stack	*min;
 	int		size;
 
+	assign_index(*a);
 	size = stack_size(*a);
 	min = find_min(*a);
 	while (*a != min)
